@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ayush Web Studio | Premium Web Development</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(212,175,55,.08), transparent 25%),
+    radial-gradient(circle at 80% 80%, rgba(212,175,55,.08), transparent 25%);
+    animation:bgMove 12s infinite alternate;
+    z-index:-1;
+}
+
+@keyframes bgMove{
+    from{transform:translateX(-40px);}
+    to{transform:translateX(40px);}
+}
+
+/* Gold Theme */
+.gold{
+    color:#d4af37;
+}
+
+.gradient{
+    background:linear-gradient(135deg,#d4af37,#f4d03f);
+    color:#000;
+}
+
+/* Cards */
+.card{
+    background:#111111;
+    border:1px solid #222;
+    transition:.5s;
+}
+
+.card:hover{
+    transform:translateY(-12px);
+    border-color:#d4af37;
+    box-shadow:0 15px 40px rgba(212,175,55,.15);
+}
+
+/* Premium Glow */
+.glow{
+    animation:glow 3s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        box-shadow:0 0 10px rgba(212,175,55,.1);
+    }
+    to{
+        box-shadow:0 0 35px rgba(212,175,55,.25);
+    }
+}
+
+/* Floating Hero */
+.float{
+    animation:float 5s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-15px);
+    }
+}
+
+/* Scroll Animation */
+.fade-up{
+    opacity:0;
+    transform:translateY(60px);
+    transition:all .9s ease;
+}
+
+.fade-up.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Button Shimmer */
+.shimmer{
+    position:relative;
+    overflow:hidden;
+}
+
+.shimmer::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:50%;
+    height:100%;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.4),
+        transparent
+    );
+}
+
+.shimmer:hover::before{
+    animation:shine 1s;
+}
+
+@keyframes shine{
+    100%{
+        left:160%;
+    }
+}
+
+/* Cursor Glow */
+#cursor{
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    background:rgba(212,175,55,.4);
+    position:fixed;
+    pointer-events:none;
+    filter:blur(10px);
+    transform:translate(-50%,-50%);
+    z-index:9999;
+}
+</style>
+</head>
+
+<body>
+
+<div id="cursor"></div>
+
+<!-- NAVBAR -->
+<nav class="fixed top-0 w-full bg-black/80 backdrop-blur-lg border-b border-neutral-900 z-50">
+<div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+
+<h1 class="text-2xl font-bold">
+WEBMAKERS<span class="gold">.</span>
+</h1>
+
+<div class="hidden md:flex gap-8">
+<a href="#about" class="hover:text-yellow-500">About</a>
+<a href="#services" class="hover:text-yellow-500">Services</a>
+<a href="#pricing" class="hover:text-yellow-500">Packages</a>
+<a href="#contact" class="hover:text-yellow-500">Contact</a>
+</div>
+
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="min-h-screen flex items-center justify-center px-6 text-center">
+
+<div class="max-w-6xl">
+
+<div class="border border-yellow-500/30 inline-block px-5 py-2 rounded-full text-yellow-500 mb-8 fade-up">
+Premium Website Development
+</div>
+
+<h1 class="text-5xl md:text-7xl font-bold leading-tight float fade-up">
+Build a Website
+<br>
+That Brings
+<span class="gold">More Clients</span>
+</h1>
+
+<p class="text-neutral-400 max-w-3xl mx-auto mt-8 text-lg fade-up">
+Professional business websites, landing pages, eCommerce stores and custom web solutions built to grow your business online.
+</p>
+
+<div class="mt-10 flex justify-center gap-4 flex-wrap fade-up">
+
+<a href="#pricing"
+class="gradient shimmer px-8 py-4 rounded-xl font-semibold hover:scale-105 transition">
+View Packages
+</a>
+
+<a href="#contact"
+class="border border-neutral-700 px-8 py-4 rounded-xl hover:border-yellow-500 transition">
+Get Free Quote
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 px-6">
+
+<div class="max-w-6xl mx-auto">
+
+<h2 class="text-4xl font-bold text-center mb-16 fade-up">
+Why Choose Me
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="text-xl font-bold mb-3">Responsive Design</h3>
+<p class="text-neutral-400">
+Looks perfect on every device.
+</p>
+</div>
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="text-xl font-bold mb-3">Fast Loading</h3>
+<p class="text-neutral-400">
+Optimized for speed and conversions.
+</p>
+</div>
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="text-xl font-bold mb-3">SEO Optimized</h3>
+<p class="text-neutral-400">
+Rank higher on Google and attract clients.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-24 px-6 bg-black">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-4xl font-bold text-center mb-16 fade-up">
+Services
+</h2>
+
+<div class="grid md:grid-cols-4 gap-8">
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="font-bold text-xl mb-3">Business Website</h3>
+<p class="text-neutral-400">Professional websites for businesses.</p>
+</div>
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="font-bold text-xl mb-3">Landing Pages</h3>
+<p class="text-neutral-400">High-converting sales pages.</p>
+</div>
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="font-bold text-xl mb-3">E-Commerce Store</h3>
+<p class="text-neutral-400">Sell products online.</p>
+</div>
+
+<div class="card p-8 rounded-3xl fade-up">
+<h3 class="font-bold text-xl mb-3">Custom Web Apps</h3>
+<p class="text-neutral-400">Tailored business solutions.</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PACKAGES -->
+<section id="pricing" class="py-24 px-6">
+
+<div class="max-w-7xl mx-auto">
+
+<h2 class="text-4xl font-bold text-center mb-16 fade-up">
+Website Packages
+</h2>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card rounded-3xl p-10 fade-up">
+<h3 class="text-2xl font-bold">Starter</h3>
+<div class="text-5xl font-bold my-6">₹4,999</div>
+
+<ul class="space-y-4 text-neutral-300">
+<li>✓ 3 Pages</li>
+<li>✓ Responsive Design</li>
+<li>✓ Contact Form</li>
+<li>✓ Basic SEO</li>
+<li>✓ Delivery in 1 Week</li>
+</ul>
+</div>
+
+<div class="card rounded-3xl p-10 border border-yellow-500 glow fade-up">
+<div class="gold mb-3">MOST POPULAR</div>
+
+<h3 class="text-2xl font-bold">Business</h3>
+<div class="text-5xl font-bold my-6">₹9,999</div>
+
+<ul class="space-y-4 text-neutral-300">
+<li>✓ Up To 7 Pages</li>
+<li>✓ Premium Design</li>
+<li>✓ WhatsApp Integration</li>
+<li>✓ SEO Setup</li>
+<li>✓ Priority Support</li>
+</ul>
+</div>
+
+<div class="card rounded-3xl p-10 fade-up">
+<h3 class="text-2xl font-bold">Premium</h3>
+<div class="text-5xl font-bold my-6">₹19,999+</div>
+
+<ul class="space-y-4 text-neutral-300">
+<li>✓ Unlimited Pages</li>
+<li>✓ Admin Dashboard</li>
+<li>✓ E-Commerce Store</li>
+<li>✓ Advanced SEO</li>
+<li>✓ Dedicated Support</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24 px-6 bg-black">
+
+<div class="max-w-3xl mx-auto">
+
+<h2 class="text-4xl font-bold text-center mb-12 fade-up">
+Start Your Project
+</h2>
+
+<form class="card p-10 rounded-3xl space-y-5 fade-up">
+
+<input type="text"
+placeholder="Full Name"
+class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
+
+<input type="text"
+placeholder="Business Name"
+class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
+
+<input type="email"
+placeholder="Email Address"
+class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
+
+<input type="tel"
+placeholder="Phone Number"
+class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
+
+<select class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
+<option>Business Website</option>
+<option>Landing Page</option>
+<option>E-Commerce Store</option>
+<option>Custom Web App</option>
+</select>
+
+<textarea rows="5"
+placeholder="Tell me about your project..."
+class="w-full p-4 bg-black border border-neutral-800 rounded-xl"></textarea>
+
+<button
+class="gradient shimmer w-full py-4 rounded-xl font-bold">
+Request Free Consultation
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="border-t border-neutral-900 py-8 text-center text-neutral-500">
+© 2026 Ayush Web Studio • Premium Web Development
+</footer>
+
+<script>
+/* Scroll Animation */
+const observer = new IntersectionObserver((entries)=>{
+entries.forEach((entry)=>{
+if(entry.isIntersecting){
+entry.target.classList.add("show");
+}
+});
+});
+
+document.querySelectorAll(".fade-up").forEach((el)=>{
+observer.observe(el);
+});
+
+/* Cursor Glow */
+const cursor=document.getElementById("cursor");
+
+document.addEventListener("mousemove",(e)=>{
+cursor.style.left=e.clientX+"px";
+cursor.style.top=e.clientY+"px";
+});
+</script>
+
+</body>
+</html>
