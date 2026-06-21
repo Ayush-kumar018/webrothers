@@ -162,7 +162,7 @@ body::before{
 <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
 
 <h1 class="text-2xl font-bold">
-WEBMAKERS<span class="gold">.</span>
+WEBROTHERS<span class="gold">.</span>
 </h1>
 
 <div class="hidden md:flex gap-8">
@@ -297,104 +297,350 @@ Services
 Website Packages
 </h2>
 
-<div class="grid md:grid-cols-3 gap-8">
+<div class="grid md:grid-cols-2 gap-8">
 
-<div class="card rounded-3xl p-10 fade-up">
-<h3 class="text-2xl font-bold">Starter</h3>
-<div class="text-5xl font-bold my-6">₹4,999</div>
+<!-- BASIC -->
+<div onclick="openPackage('basic')"
+class="card rounded-3xl p-10 cursor-pointer fade-up">
 
-<ul class="space-y-4 text-neutral-300">
-<li>✓ 3 Pages</li>
-<li>✓ Responsive Design</li>
+<h3 class="text-3xl font-bold">
+Basic Website
+</h3>
+
+<p class="text-neutral-400 mt-3">
+Perfect for local businesses and startups.
+</p>
+
+<div class="text-5xl font-bold my-6 gold">
+₹4,999
+</div>
+
+<ul class="space-y-3 text-neutral-300">
+<li>✓ 1-5 Pages</li>
 <li>✓ Contact Form</li>
-<li>✓ Basic SEO</li>
-<li>✓ Delivery in 1 Week</li>
+<li>✓ WhatsApp Button</li>
+<li>✓ Mobile Responsive</li>
+<li>✓ Google Maps</li>
 </ul>
-</div>
 
-<div class="card rounded-3xl p-10 border border-yellow-500 glow fade-up">
-<div class="gold mb-3">MOST POPULAR</div>
-
-<h3 class="text-2xl font-bold">Business</h3>
-<div class="text-5xl font-bold my-6">₹9,999</div>
-
-<ul class="space-y-4 text-neutral-300">
-<li>✓ Up To 7 Pages</li>
-<li>✓ Premium Design</li>
-<li>✓ WhatsApp Integration</li>
-<li>✓ SEO Setup</li>
-<li>✓ Priority Support</li>
-</ul>
-</div>
-
-<div class="card rounded-3xl p-10 fade-up">
-<h3 class="text-2xl font-bold">Premium</h3>
-<div class="text-5xl font-bold my-6">₹19,999+</div>
-
-<ul class="space-y-4 text-neutral-300">
-<li>✓ Unlimited Pages</li>
-<li>✓ Admin Dashboard</li>
-<li>✓ E-Commerce Store</li>
-<li>✓ Advanced SEO</li>
-<li>✓ Dedicated Support</li>
-</ul>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="py-24 px-6 bg-black">
-
-<div class="max-w-3xl mx-auto">
-
-<h2 class="text-4xl font-bold text-center mb-12 fade-up">
-Start Your Project
-</h2>
-
-<form class="card p-10 rounded-3xl space-y-5 fade-up">
-
-<input type="text"
-placeholder="Full Name"
-class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
-
-<input type="text"
-placeholder="Business Name"
-class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
-
-<input type="email"
-placeholder="Email Address"
-class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
-
-<input type="tel"
-placeholder="Phone Number"
-class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
-
-<select class="w-full p-4 bg-black border border-neutral-800 rounded-xl">
-<option>Business Website</option>
-<option>Landing Page</option>
-<option>E-Commerce Store</option>
-<option>Custom Web App</option>
-</select>
-
-<textarea rows="5"
-placeholder="Tell me about your project..."
-class="w-full p-4 bg-black border border-neutral-800 rounded-xl"></textarea>
-
-<button
-class="gradient shimmer w-full py-4 rounded-xl font-bold">
-Request Free Consultation
+<button class="gradient mt-8 px-6 py-3 rounded-xl">
+View Details
 </button>
 
-</form>
+</div>
+
+<!-- BUSINESS -->
+<div onclick="openPackage('business')"
+class="card rounded-3xl p-10 border border-yellow-500 glow cursor-pointer fade-up">
+
+<div class="gold mb-3">
+MOST POPULAR
+</div>
+
+<h3 class="text-3xl font-bold">
+Business Website
+</h3>
+
+<p class="text-neutral-400 mt-3">
+Advanced website with payments and online orders.
+</p>
+
+<div class="text-5xl font-bold my-6 gold">
+₹9,999+
+</div>
+
+<ul class="space-y-3 text-neutral-300">
+<li>✓ Add To Cart</li>
+<li>✓ Payment Gateway</li>
+<li>✓ Admin Dashboard</li>
+<li>✓ User Accounts</li>
+<li>✓ Order Tracking</li>
+</ul>
+
+<button class="gradient mt-8 px-6 py-3 rounded-xl">
+View Details
+</button>
+
+</div>
+
+</div>
 
 </div>
 
 </section>
 
+<!-- BASIC MODAL -->
+<div id="basicModal"
+class="hidden fixed inset-0 bg-black/95 z-50 overflow-y-auto">
+
+<div class="max-w-5xl mx-auto p-8">
+
+<button onclick="closePackage('basic')"
+class="gradient px-6 py-3 rounded-xl mb-10">
+Close
+</button>
+
+<h2 class="text-5xl font-bold mb-6">
+Basic Website Package
+</h2>
+
+<p class="text-neutral-400 text-xl mb-12">
+Ideal for restaurants, gyms, salons,
+local businesses, freelancers and startups.
+</p>
+
+<div class="grid md:grid-cols-2 gap-8">
+
+<div class="card p-8 rounded-3xl">
+<h3 class="text-2xl font-bold mb-4">
+Included Features
+</h3>
+
+<ul class="space-y-4">
+<li>✓ Home Page</li>
+<li>✓ About Page</li>
+<li>✓ Services Page</li>
+<li>✓ Contact Page</li>
+<li>✓ WhatsApp Integration</li>
+<li>✓ Google Maps</li>
+<li>✓ Mobile Responsive</li>
+<li>✓ Contact Form</li>
+<li>✓ Basic SEO</li>
+<li>✓ SSL Security</li>
+</ul>
+</div>
+
+<div class="card p-8 rounded-3xl">
+<h3 class="text-2xl font-bold mb-4">
+Best For
+</h3>
+
+<ul class="space-y-4">
+<li>✓ Gym Website</li>
+<li>✓ Restaurant Website</li>
+<li>✓ Salon Website</li>
+<li>✓ Real Estate Landing Page</li>
+<li>✓ Coaching Institute</li>
+<li>✓ Personal Portfolio</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- BUSINESS MODAL -->
+<div id="businessModal"
+class="hidden fixed inset-0 bg-black/95 z-50 overflow-y-auto">
+
+<div class="max-w-6xl mx-auto p-8">
+
+<button onclick="closePackage('business')"
+class="gradient px-6 py-3 rounded-xl mb-10">
+Close
+</button>
+
+<h2 class="text-5xl font-bold mb-6">
+Business Website Package
+</h2>
+
+<p class="text-neutral-400 text-xl mb-12">
+Complete eCommerce and business automation solution.
+</p>
+
+<div class="grid md:grid-cols-3 gap-8">
+
+<div class="card p-8 rounded-3xl">
+<h3 class="text-2xl font-bold mb-4">
+Store Features
+</h3>
+
+<ul class="space-y-3">
+<li>✓ Product Listing</li>
+<li>✓ Categories</li>
+<li>✓ Product Search</li>
+<li>✓ Product Gallery</li>
+<li>✓ Reviews</li>
+<li>✓ Wishlist</li>
+</ul>
+</div>
+
+<div class="card p-8 rounded-3xl">
+<h3 class="text-2xl font-bold mb-4">
+Sales Features
+</h3>
+
+<ul class="space-y-3">
+<li>✓ Add To Cart</li>
+<li>✓ Checkout System</li>
+<li>✓ Razorpay</li>
+<li>✓ Stripe</li>
+<li>✓ Coupons</li>
+<li>✓ Order Tracking</li>
+</ul>
+</div>
+
+<div class="card p-8 rounded-3xl">
+<h3 class="text-2xl font-bold mb-4">
+Admin Features
+</h3>
+
+<ul class="space-y-3">
+<li>✓ Dashboard</li>
+<li>✓ Manage Orders</li>
+<li>✓ Manage Products</li>
+<li>✓ Manage Customers</li>
+<li>✓ Analytics</li>
+<li>✓ Reports</li>
+</ul>
+</div>
+
+</div>
+
+<div class="mt-12 card p-10 rounded-3xl">
+
+<h3 class="text-3xl font-bold mb-6">
+Business Growth Benefits
+</h3>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<div>🚀 Online Sales 24/7</div>
+<div>🚀 Automated Orders</div>
+<div>🚀 Accept Online Payments</div>
+<div>🚀 Customer Accounts</div>
+<div>🚀 Better SEO Ranking</div>
+<div>🚀 Scalable Business Platform</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+function openPackage(type){
+if(type==='basic'){
+document.getElementById('basicModal').classList.remove('hidden');
+document.body.style.overflow='hidden';
+}
+
+if(type==='business'){
+document.getElementById('businessModal').classList.remove('hidden');
+document.body.style.overflow='hidden';
+}
+}
+
+function closePackage(type){
+
+if(type==='basic'){
+document.getElementById('basicModal').classList.add('hidden');
+}
+
+if(type==='business'){
+document.getElementById('businessModal').classList.add('hidden');
+}
+
+document.body.style.overflow='auto';
+}
+</script>
+<section id="contact" class="py-24 px-4 bg-black">
+
+  <div class="max-w-6xl mx-auto">
+
+    <div class="text-center mb-12">
+      <h2 class="text-5xl font-bold">
+        Let's Build Your Website
+      </h2>
+
+      <p class="text-neutral-400 mt-4">
+        Tell us about your project and get a free consultation.
+      </p>
+    </div>
+
+    <!-- FORM START -->
+    <div id="contact-form" class="max-w-3xl mx-auto">
+
+      <form
+        action="https://formspree.io/f/mzdlpopa"
+        method="POST"
+        class="card p-8 md:p-10 rounded-3xl space-y-5">
+
+        <div class="grid md:grid-cols-2 gap-5">
+
+          <input
+            type="text"
+            name="name"
+            placeholder="First Name"
+            required
+            class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800">
+
+          <input
+            type="email"
+            name="email"
+            placeholder="Last Name"
+            required
+            class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800">
+
+        </div>
+        <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+            class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800">
+
+
+        <input
+          type="text"
+          name="business"
+          placeholder="Business Name"
+          class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800">
+
+        <select
+          name="package"
+          class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800">
+
+          <option value="">Select Package</option>
+          <option value="Basic Website">Basic Website</option>
+          <option value="Business Website">Business Website</option>
+          <option value="E-Commerce Website">E-Commerce Website</option>
+          <option value="Custom Website">Custom Website</option>
+
+        </select>
+
+        <textarea
+          rows="6"
+          name="message"
+          placeholder="Tell me about your project..."
+          required
+          class="w-full p-4 rounded-xl bg-[#111] border border-neutral-800"></textarea>
+
+        <input
+          type="hidden"
+          name="_subject"
+          value="New Website Inquiry">
+
+        <button
+          type="submit"
+          class="gradient px-10 py-4 rounded-xl font-bold hover:scale-105 transition">
+
+          Send Inquiry
+
+        </button>
+
+      </form>
+
+    </div>
+    <!-- FORM END -->
+
+  </div>
+
+</section>
 <!-- FOOTER -->
 <footer class="border-t border-neutral-900 py-8 text-center text-neutral-500">
 © 2026 Ayush Web Studio • Premium Web Development
